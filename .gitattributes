@@ -1,0 +1,2 @@
+# These are preserved publishing originals. Never normalise or text-diff their bytes.
+site/downloads/*.pdf binary
