@@ -6,7 +6,8 @@
   "outputDirectory": "dist",
   "git": {
     "deploymentEnabled": {
-      "master": false
+      "master": false,
+      "codex/drumbooks-rc": false
     }
   },
   "redirects": [
