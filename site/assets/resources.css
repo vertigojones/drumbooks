@@ -1,0 +1,40 @@
+/* The lesson shelf: typography and colours follow the print catalogue. */
+.paper-choice{border-top:1px solid var(--rule);margin-top:.45em;padding-top:.2em}.related-twisters{margin-top:1.2rem;font-size:.92rem}
+.bar nav a{min-height:44px;display:inline-flex;align-items:center}
+.shelf-callout{border-block:1px solid #bdb293;background:#f3d99a}
+.shelf-callout>.wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:20px}
+.shelf-callout h2{font-size:clamp(1.6rem,3vw,2.3rem);margin:.1em 0}
+.shelf-callout .eyebrow{color:#57451b}.shelf-callout .btn{flex:none}.book-callout>.wrap{justify-content:flex-start;padding-block:6px}
+.library-hero{background:#214b46;color:#fff9e8;border-bottom:5px solid var(--ink)}
+.library-hero>.wrap{display:grid;grid-template-columns:1.35fr .82fr;align-items:center;gap:6%;padding-block:clamp(24px,3vw,42px)}
+.library-hero h1{font-size:clamp(2.65rem,5vw,4.9rem);margin:.11em 0 .16em}
+.library-hero h1 em{color:var(--sun);font-weight:400}.library-hero .intro{max-width:55ch}
+.notation-slip{background:#fff;color:var(--ink);padding:12px 17px 8px;border-bottom:4px solid #dfb15f;transform:rotate(-2deg)}
+.notation-slip img{width:100%;height:auto;display:block}.notation-slip figcaption{font-size:.64rem;margin-top:5px}
+.shelf-index{border-bottom:1px solid var(--rule);background:#f1ead7}.shelf-index .wrap{display:flex;gap:.45rem 1.45rem;align-items:center;flex-wrap:wrap;padding-block:5px}
+.shelf-index a{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem;text-decoration:underline}.shelf-index strong{font-size:.73rem;text-transform:uppercase;letter-spacing:.05em}
+.library{padding-bottom:36px}.library section{scroll-margin-top:.8rem}.library-section{margin-top:32px}
+.library-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1em;border-bottom:2px solid var(--ink);padding-bottom:.55em;margin-bottom:.85rem}
+.library-heading h2{font-size:clamp(1.65rem,3vw,2.4rem)}.library-heading>a{font-size:.9rem;font-weight:650}
+.library-features,.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+.library-feature{display:grid;grid-template-columns:minmax(65px,27%) 1fr;gap:18px;background:#ece5d3;border-top:5px solid #99526b;padding:16px;scroll-margin-top:14px}
+.library-feature:nth-child(2){background:#f2e4c6;border-color:#976419}
+.document-cover{align-self:start;width:100%;height:auto;display:block;box-shadow:2px 3px 0 #28271a35}
+.library article h3{font-size:clamp(1.1rem,1.65vw,1.45rem);line-height:1.15;letter-spacing:-.027em;margin:.13em 0 .25em}
+.library article p{font-size:.93rem}.library .pdf-meta{font:650 .72rem/1.4 ui-monospace,Menlo,monospace;color:#464e43;margin:.55rem 0 .14rem}
+.resource-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.resource-actions a{display:inline-flex;align-items:center;min-height:44px;font-weight:720;font-size:.88rem}
+.resource-actions a:first-child{color:#284075}.library .resource-crosslink{font-size:.81rem;margin-top:.18rem}
+.lesson-grid{gap:0 26px}.lesson-item{display:grid;grid-template-columns:62px minmax(0,1fr);gap:15px;align-items:start;padding:14px 0;border-bottom:1px solid var(--rule)}
+.lesson-item .document-cover{border:1px solid #d4d1bd;box-shadow:none}.lesson-item .resource-actions{margin-top:-3px}
+.lesson-item .pdf-meta{margin-top:4px}.shelf-intro{max-width:70ch;margin-bottom:.5rem}
+.library .back-up{display:inline-block;min-height:44px;margin-top:14px;font-size:.88rem}
+@media(max-width:750px){.library-feature{grid-template-columns:70px 1fr;gap:10px;padding:12px}.library-features,.lesson-grid{gap:0 16px}}
+@media(max-width:620px){.bar{display:grid;gap:2px;padding-top:9px}.bar nav{justify-content:flex-start;gap:20px;flex-wrap:wrap}.bar nav a{min-height:44px;padding:4px 0;font-size:.87rem}
+.shelf-callout>.wrap{display:block;padding-block:16px}.shelf-callout .btn{margin-top:10px}.book-callout>.wrap{padding-block:9px}.shelf-callout p{font-size:.93rem}
+.library-hero>.wrap{grid-template-columns:1fr;padding-block:18px;gap:0}.library-hero h1{font-size:2.65rem}.library-hero .intro{font-size:.94rem}.notation-slip{display:none}
+.shelf-index .wrap{gap:0 14px;padding-block:2px}.shelf-index strong{display:none}.shelf-index a{font-size:.82rem;min-height:44px}
+.library-section{margin-top:22px}.library-heading{align-items:flex-start;flex-direction:column;gap:.35rem;margin-bottom:.5rem}.library-heading>a{padding-bottom:3px}
+.library-features,.lesson-grid{grid-template-columns:1fr}.library-features{gap:10px}.library-feature{grid-template-columns:minmax(67px,23%) 1fr}
+.lesson-item{grid-template-columns:48px minmax(0,1fr);gap:12px;padding:11px 0}.library .resource-actions{gap:1.1rem}
+}
