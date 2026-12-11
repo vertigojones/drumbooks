@@ -1,4 +1,9 @@
 /* The lesson shelf: typography and colours follow the print catalogue. */
+.library article[id]{scroll-margin-top:1rem}
+.library .library-feature .resource-crosslink{font-size:.9rem}
+.library-heading a{flex:none}
+.notation-slip a{display:block}
+@media(max-width:750px){.library-heading>a{flex:initial}}
 .paper-choice{border-top:1px solid var(--rule);margin-top:.45em;padding-top:.2em}.related-twisters{margin-top:1.2rem;font-size:.92rem}
 .bar nav a{min-height:44px;display:inline-flex;align-items:center}
 .shelf-callout{border-block:1px solid #bdb293;background:#f3d99a}

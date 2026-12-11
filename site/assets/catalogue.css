@@ -8,3 +8,75 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.045em}h1,h2{font-family:Georgia,"Time
 .edition-details{padding-block:.5rem 1rem}.edition-details h2{font-size:1.65rem;margin-bottom:.4rem}.edition-details p{max-width:70ch;font:1.06rem/1.5 Georgia,serif}.edition-details dl{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin:1rem 0 0}.edition-details dt{font-size:.875rem;font-weight:700;color:#3f5148}.edition-details dd{margin:.12rem 0 0;font-size:1rem;line-height:1.5;font-variant-numeric:tabular-nums}
 .imprint-footer{border-top:3px solid var(--sun);display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:1.5rem}.imprint-name{display:flex;align-items:center;gap:.75rem}.imprint-name strong{font:700 1.25rem/1.2 Georgia,serif}.imprint-name p,.copyright{font-size:.94rem;line-height:1.5}.imprint-name p{margin-top:.2rem}.copyright{max-width:33ch;color:#e5dec9}footer a:focus-visible{outline-color:var(--sun)}
 @media(max-width:620px){.edition-details dl{display:grid;gap:.6rem}.edition-details dl>div{display:grid;grid-template-columns:5.2rem 1fr;gap:.5rem;align-items:baseline}.edition-details dd{margin:0}.imprint-footer{display:grid;gap:1rem;padding-block:1.25rem}.copyright{max-width:none;padding-top:.75rem;border-top:1px solid #626a62}.imprint-name img{width:34px;height:34px}}
+/* Paired teaching examples from the original worksheets. */
+.hero p.method-line {
+  max-width:none;
+  font:700 clamp(1.06rem,1.45vw,1.32rem)/1.3 Georgia,serif;
+  letter-spacing:-.025em;
+  text-wrap:balance;
+  margin:.65em 0 .35em;
+}
+.method-line em{color:var(--sun)}
+.hero .actions{margin-top:1rem;gap:.5rem 1.35rem}
+.hero .actions .btn{margin-top:0}
+.hero .more{padding-block:.65rem}
+.lesson-demo{background:#f3d99a;border-block:1px solid #bdb293}
+.lesson-pair,.book-preview{
+  display:grid;
+  grid-template-columns:minmax(0, .88fr) minmax(0,1.25fr);
+  gap:5%;
+  align-items:center;
+  padding-block:clamp(1.4rem,2.7vw,2.6rem);
+}
+.lesson-demo .eyebrow{color:#614818}
+.lesson-copy h2{margin:.28em 0 .42em;text-wrap:balance}
+.lesson-copy h2 em{color:#80213e}
+.lesson-copy p+p,.who p+p{margin-top:.65rem}
+.lesson-copy .actions{margin-top:1.1rem;gap:.35rem 1.1rem}
+.scores a{
+  display:block;
+  padding:.8rem 1rem;
+  border-left:5px solid #922747;
+  background:white;
+  text-decoration:none;
+}
+.scores a+a{margin-top:.65rem;border-color:#205d43}
+.scores a>span{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:.45em;
+  font-weight:700;
+  margin-bottom:.5rem;
+}
+.scores small{font-size:.84rem;text-decoration:underline;white-space:nowrap;color:var(--blue)}
+.scores img{width:100%;height:auto;display:block}
+.scores figcaption{text-wrap:balance;font-size:.75rem;color:#494330;margin-top:.65rem;letter-spacing:0}
+.book-preview{align-items:start;padding-block:1.25rem;font-size:.98rem}
+.cover-link{display:grid;place-items:center;position:absolute;inset:0}
+.cover-link:focus-visible,.product .art:focus-visible{outline:3px solid var(--ink);outline-offset:-5px}
+#publisher{padding-block:1.3rem 2rem;overflow-wrap:anywhere;border-top:1px solid var(--rule)}
+#publisher h2{font-size:1.65rem}
+.imprint-name p a{white-space:nowrap}
+@media(min-width:621px) and (max-width:750px){
+  .hero .actions{column-gap:.75rem}
+  .hero .btn{padding-inline:.6rem}
+  .hero .more{font-size:.85rem}
+}
+#publisher p{max-width:86ch;margin-top:.65rem}
+@media(max-width:800px){
+  .lesson-pair,.book-preview{grid-template-columns:1fr;gap:1rem}
+  .scores a{padding:.7rem}
+}
+@media(max-width:620px){
+  .hero h1{font-size:clamp(2rem,10.5vw,4rem)}
+  .snare{width:41%;top:clamp(29px,7.8vw,46px)}
+  .hero p.method-line{font-size:1.05rem;max-width:34ch}
+  .hero .actions{margin-top:.7rem;gap:.3rem 1rem}
+  .lesson-copy,.book-preview{font-size:.94rem}
+  .lesson-pair{padding-block:1.2rem}
+  .scores a{padding:.65rem .48rem;border-width:4px}
+  .scores a>span{font-size:.9rem}
+  .scores small{font-size:.78rem}
+  .lesson-copy .actions{margin-top:.8rem}
+}
