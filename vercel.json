@@ -1,0 +1,105 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node release/build.mjs",
+  "outputDirectory": "dist",
+  "git": {
+    "deploymentEnabled": {
+      "master": false
+    }
+  },
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources.html",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/free_bonus_exercises.html",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/books",
+      "destination": "/#books",
+      "permanent": true
+    },
+    {
+      "source": "/our_books.html",
+      "destination": "/#books",
+      "permanent": true
+    },
+    {
+      "source": "/our_method_books.html",
+      "destination": "/#books",
+      "permanent": true
+    },
+    {
+      "source": "/drum_twisters.html",
+      "destination": "/books/drum-twisters/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/author/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/author/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "missing": [
+        {
+          "type": "host",
+          "value": "www.teacherandstudentbooks.com"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
+}
